@@ -1,0 +1,1 @@
+{"description":"Your session has expired, please log in again — the one-line version that hurts.","engines":{"node":">=22"},"license":"MIT","name":"u-azazex-your-session-has-expired-the-one-line-6bbcc24e-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
